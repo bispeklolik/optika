@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-Four lenses I built for myself, to point at a project depending on the task. This isn't
+Five lenses I built for myself, to point at a project depending on the task. This isn't
 "another assistant" — each one forces Claude to think in one particular mode. Point the
 right lens, get the right view.
 
@@ -14,6 +14,7 @@ right lens, get the right view.
 | 80/20 | `/8020` | you don't know where to start — you need a plan and a path to MVP |
 | The New Director — Fresh Eyes | `/fresh-view` | it feels like the whole idea is off — you need an outside view |
 | Rethink | `/rethink` | development is stuck and you can't tell why |
+| Second Bottom | `/vtoroe-dno` | the project already works, but it feels like it can do more than it was built for |
 
 ---
 
@@ -92,6 +93,49 @@ self-contained refactor spec — for a human or a model to execute.
 > This is the lens that moved my own stuck project off dead center: it showed the wall was
 > not in the idea and not in the model, but in one missing layer — and that it's fixable
 > locally, without rewriting everything.
+
+## 🕳️ Second Bottom — `/vtoroe-dno`
+
+Sometimes you build something for one purpose, and later it turns out to have far more
+functions and usefulness than was visible at the start — usefulness that only shows up
+when you look at it a certain way. I wanted a lens that tunes Claude's thinking and gaze
+exactly like that: to look at **already existing** projects and see more in them than they
+were designed for — which other functions and goals they already serve.
+
+**My push:** the story of how Google's search query logs — essentially production waste —
+turned into its main asset. It's also a story of surveillance. So the lens has a mandatory
+check: people's traces are put to use only in ways those people would agree to themselves.
+
+**The metaphor:** *vtoroe dno* is Russian for a false bottom. A suitcase has the bottom
+you see, and a second one you only find by knocking on it. A project's visible bottom is
+the goal it was built for. The second one is what it has accumulated and learned to do
+along the way.
+
+The lens tears nothing down (that's `/fresh-view`) and fixes nothing (that's `/architect`
+and `/rethink`). It goes through the **real files** — code, data, logs, caches, utility
+scripts, test fixtures — and takes an inventory of what the project **accumulates,
+produces on the side, knows, can do, and connects**. The core move: look at the thing,
+not at its purpose.
+
+It works in two passes: a **bold sweep** (two or three new roles for every item, nothing
+filtered out yet) and a **strict knock test** (every finding needs evidence: a file path or
+a number). "Sell it as SaaS," "build an API," "move it to another channel" with no ready
+thing underneath is not a second bottom but a new feature or plain scaling; it goes to
+"Filtered out."
+
+**Examples of how it thinks:**
+- A debug log written "just in case" turns out to be a ready labeled dataset: you can test
+  or train a cheap model for the same narrow task on it.
+- A file-parsing engine written for one program turns out to be a text cleaner for a
+  neighboring project where the same thing is currently checked by hand.
+- But "make a web version and sell subscriptions" is not a finding: it isn't in the files,
+  it's a new feature.
+
+The output: 🎯 **Intended** → 📦 **Inventory** → 🕳️ **Second bottom** (was → became,
+evidence, who it serves, ethics) → 🗑️ **Filtered out** → ❔ **Unverified** → one
+**cheapest check** of the best finding. With five or more findings or several projects,
+it also makes an HTML map of the findings. The lens builds nothing on its own: the
+decision is mine.
 
 ---
 

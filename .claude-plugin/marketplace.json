@@ -3,15 +3,26 @@
   "owner": {
     "name": "bispeklolik"
   },
-  "description": "Оптика — набор из четырёх аналитических линз для проектов.",
+  "description": "Оптика — набор из пяти аналитических линз для проектов.",
   "plugins": [
     {
       "name": "optika",
       "source": "./",
       "displayName": "Оптика",
-      "description": "Четыре аналитические линзы в одном плагине: Архитектор (/architect), 80 на 20 (/8020), Свежий Взгляд (/fresh-view), Rethink-диагностика (/rethink). Наводишь нужную линзу под задачу.",
+      "description": "Пять аналитических линз в одном плагине: Архитектор (/architect), 80 на 20 (/8020), Свежий Взгляд (/fresh-view), Rethink-диагностика (/rethink), Второе дно (/vtoroe-dno). Наводишь нужную линзу под задачу.",
       "license": "MIT",
-      "keywords": ["optika", "lenses", "architecture", "pareto", "fresh-eyes", "diagnosis", "thinking-tools"]
+      "keywords": [
+        "optika",
+        "lenses",
+        "architecture",
+        "pareto",
+        "fresh-eyes",
+        "diagnosis",
+        "thinking-tools",
+        "hidden-value",
+        "by-product",
+        "exaptation"
+      ]
     }
   ]
 }
